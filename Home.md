@@ -1,1 +1,1 @@
-Welcome to the little-backup-box wiki!
+Welcome to the Little Backup Box wiki!
