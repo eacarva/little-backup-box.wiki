@@ -15,3 +15,7 @@ mmcblk0     179:0    0  14.5G  0 disk
 ```
 
 The important part here is the names (*sdb1* and *sda2*) and mount points (*/media/card* and */media/storage*). If the names are different, you need to adjust the values of the STORAGE_DEV and CARD_DEV variables in the *backup.sh* script.
+
+## SSL certificate error
+
+If you get the _curl: 60 SSL certificate problem_ error when running the installer script, you can fix the problem by manually setting the correct date and time on the Raspberry Pi.
