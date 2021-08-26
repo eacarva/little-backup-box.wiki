@@ -14,7 +14,7 @@ mmcblk0     179:0    0  14.5G  0 disk
 └─mmcblk0p1 179:1    0    63M  0 part /boot
 ```
 
-The important part here is the names (*sdb1* and *sda2*) and mount points (*/media/card* and */media/storage*). If the names are different, you need to adjust the values of the STORAGE_DEV and CARD_DEV variables in the *backup.sh* script.
+The important part here is the names (*sdb1* and *sda2*) and mount points (*/media/card* and */media/storage*). If the names are different, you need to adjust the values of the `STORAGE_DEV` and `CARD_DEV` variables in the  _config.cfg_ configuration file.
 
 ## SSL certificate error
 
