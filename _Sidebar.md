@@ -3,6 +3,7 @@
 2. [Hardware](https://github.com/outdoorbits/little-backup-box/wiki/02.-Hardware)
 3. [Installation](https://github.com/outdoorbits/little-backup-box/wiki/03.-Installation)
 4. [Setup](https://github.com/outdoorbits/little-backup-box/wiki/04.-Setup)
+	1. [VPN](https://github.com/outdoorbits/little-backup-box/wiki/04a.-VPN)
 5. [Operation](https://github.com/outdoorbits/little-backup-box/wiki/05.-Operation)
 	1. [View image viewer](https://github.com/outdoorbits/little-backup-box/wiki/05a.-view-image-viewer)
 6. [Thoughts for travelling](https://github.com/outdoorbits/little-backup-box/wiki/06.-Thoughts-for-travelling)
