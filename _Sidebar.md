@@ -1,7 +1,9 @@
 
 1. [Home](https://github.com/outdoorbits/little-backup-box/wiki)
 2. [Hardware](https://github.com/outdoorbits/little-backup-box/wiki/02.-Hardware)
-	1. [Displaymenu](https://github.com/outdoorbits/little-backup-box/wiki/02a.-Displaymenu)
+	1. [Display](https://github.com/outdoorbits/little-backup-box/wiki/02a.-Display)
+	2. [Displaymenu and buttons](https://github.com/outdoorbits/little-backup-box/wiki/02b.-Displaymenu)
+	3. [Fan](https://github.com/outdoorbits/little-backup-box/wiki/02c.-Fan)
 3. [Installation](https://github.com/outdoorbits/little-backup-box/wiki/03.-Installation)
 4. [Setup](https://github.com/outdoorbits/little-backup-box/wiki/04.-Setup)
 	1. [VPN](https://github.com/outdoorbits/little-backup-box/wiki/04a.-VPN)
