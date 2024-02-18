@@ -4,6 +4,7 @@
 	1. [Display](https://github.com/outdoorbits/little-backup-box/wiki/02a.-Display)
 	2. [Displaymenu and buttons](https://github.com/outdoorbits/little-backup-box/wiki/02b.-Displaymenu)
 	3. [Fan](https://github.com/outdoorbits/little-backup-box/wiki/02c.-Fan)
+	4. [Power supply](https://github.com/outdoorbits/little-backup-box/wiki/02d.-Power)
 3. [Installation](https://github.com/outdoorbits/little-backup-box/wiki/03.-Installation)
 	1. [Installation on a touchscreen system](https://github.com/outdoorbits/little-backup-box/wiki/03a.-Installation-on-a-touchscreen-system)
 4. [Setup](https://github.com/outdoorbits/little-backup-box/wiki/04.-Setup)
