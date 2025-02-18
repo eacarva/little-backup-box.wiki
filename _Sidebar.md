@@ -12,6 +12,6 @@
 	2. [Cloud services](https://github.com/outdoorbits/little-backup-box/wiki/04b.-Cloud-services)
 5. [Operation](https://github.com/outdoorbits/little-backup-box/wiki/05.-Operation)
 	1. [View image viewer](https://github.com/outdoorbits/little-backup-box/wiki/05a.-view-image-viewer)
-	1. [Comitup](https://github.com/outdoorbits/little-backup-box/wiki/05b.-Comitup)
+	2. [Comitup](https://github.com/outdoorbits/little-backup-box/wiki/05b.-Comitup)
 6. [Thoughts for travelling](https://github.com/outdoorbits/little-backup-box/wiki/06.-Thoughts-for-travelling)
 7. [Troubleshooting](https://github.com/outdoorbits/little-backup-box/wiki/07.-Troubleshooting)
