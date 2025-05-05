@@ -2,6 +2,7 @@
 1. [Home](https://github.com/outdoorbits/little-backup-box/wiki)
 2. [Hardware](https://github.com/outdoorbits/little-backup-box/wiki/02.-Hardware)
 	1. [Display](https://github.com/outdoorbits/little-backup-box/wiki/02a.-Display)
+		1. [ST7735](https://github.com/outdoorbits/little-backup-box/wiki/02a-1.-ST7735-Devices)
 	2. [Displaymenu and buttons](https://github.com/outdoorbits/little-backup-box/wiki/02b.-Displaymenu)
 	3. [Fan](https://github.com/outdoorbits/little-backup-box/wiki/02c.-Fan)
 	4. [Power supply](https://github.com/outdoorbits/little-backup-box/wiki/02d.-Power)
