@@ -1,5 +1,5 @@
 
-1. [Home](<https://github.com/outdoorbits/little backup box/wiki)
+1. [Home](<https://github.com/outdoorbits/little backup box/wiki>)
 2. [Hardware](<https://github.com/outdoorbits/little backup box/wiki/02. Hardware>)
 	1. [Display](<https://github.com/outdoorbits/little backup box/wiki/02a. Display>)
 		1. [ST7735](<https://github.com/outdoorbits/little backup box/wiki/02a 1. ST7735-Devices>)
