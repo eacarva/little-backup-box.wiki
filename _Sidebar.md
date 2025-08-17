@@ -11,6 +11,7 @@
 4. [Setup](https://github.com/outdoorbits/little-backup-box/wiki/04._Setup)
 	1. [VPN](https://github.com/outdoorbits/little-backup-box/wiki/04a._VPN)
 	2. [Cloud services](https://github.com/outdoorbits/little-backup-box/wiki/04b._Cloud_services)
+	3. [Telegram](https://github.com/outdoorbits/little-backup-box/wiki/04c_Telegram)
 5. [Operation](https://github.com/outdoorbits/little-backup-box/wiki/05._Operation)
 	1. [View image viewer](https://github.com/outdoorbits/little-backup-box/wiki/05a._view_image_viewer)
 	2. [Comitup](https://github.com/outdoorbits/little-backup-box/wiki/05b._Comitup)
