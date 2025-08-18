@@ -4,36 +4,36 @@
 To publish media from Little-Backup-Box to Telegram, you first need to set up a bot and a group or channel. This is an example setup.
 
 ## Open a new chat with "BotFather"
-![image](images/telegram/01_botfather.jpg)
+<kbd><img src="images/telegram/01_botfather.jpg" /></kbd>
 
 ## Start
-![image](images/telegram/02_bot_start.jpg)
+<kbd><img src="images/telegram/02_bot_start.jpg" /></kbd>
 
 ## Select "/newbot"
-![image](images/telegram/03_newbot.jpg)
+<kbd><img src="images/telegram/03_newbot.jpg" /></kbd>
 
 ## Choose a nickname for the bot
-![image](images/telegram/04_newbot_call.jpg)
+<kbd><img src="images/telegram/04_newbot_call.jpg" /></kbd>
 
 ## Choose a username for the bot
 The username must not contain spaces and must end with "_bot".
-![image](images/telegram/05_newbot_username.jpg)
+<kbd><img src="images/telegram/05_newbot_username.jpg" /></kbd>
 
 ## Copy the token and keep it secret
 Later you will need the token for the setup of the Little-Backup-Box
-![image](images/telegram/06_newbot_token.jpg)
+<kbd><img src="images/telegram/06_newbot_token.jpg" /></kbd>
 
 ## Create a new group and add the bot
-![image](images/telegram/07_new_group_-_add_bot.jpg)
+<kbd><img src="images/telegram/07_new_group_-_add_bot.jpg" /></kbd>
 
 ## The bot is now a member of the group
-![image](images/telegram/08_new_group_-_added_bot.jpg)
+<kbd><img src="images/telegram/08_new_group_-_added_bot.jpg" /></kbd>
 
 ## Post a message to the group. This will create a chat ID.
-![image](images/telegram/09_activate_by_message.jpg)
+<kbd><img src="images/telegram/09_activate_by_message.jpg" /></kbd>
 
 ## Finished!
-![image](images/telegram/10_activated_by_message.jpg)
+<kbd><img src="images/telegram/10_activated_by_message.jpg" /></kbd>
 
 # Setup Little-Backup-Box
 Now all you have to do is enter your token in the Little-Backup-Box setup and retrieve the chat ID.
