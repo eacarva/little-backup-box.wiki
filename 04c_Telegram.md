@@ -38,3 +38,6 @@ Later you will need the token for the setup of the Little-Backup-Box
 # Setup Little-Backup-Box
 Now all you have to do is enter your token in the Little-Backup-Box setup and retrieve the chat ID.
 In View, you can now mark media for upload and publish it to your group from the backup page.
+
+# Troubleshooting
+If the desired chat does not appear (or no longer appears) in the Telegram chat selection list in Little-Backup-Box, simply post "/start" in that chat.
