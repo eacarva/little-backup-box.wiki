@@ -4,7 +4,7 @@
 	1. [Display](https://github.com/outdoorbits/little-backup-box/wiki/02a._Display)
 		1. [ST7735](https://github.com/outdoorbits/little-backup-box/wiki/02a_1._ST7735-Devices)
 	2. [Displaymenu and buttons](https://github.com/outdoorbits/little-backup-box/wiki/02b._Displaymenu)
-		1. (Adafruit 128x64 OLED Bonnet for Raspberry Pi)[https://github.com/outdoorbits/little-backup-box/wiki/02b-01._Adafruit_128x64_OLED_Bonnet_for_Raspberry_Pi]
+		1. [Adafruit 128x64 OLED Bonnet for Raspberry Pi](https://github.com/outdoorbits/little-backup-box/wiki/02b-01._Adafruit_128x64_OLED_Bonnet_for_Raspberry_Pi)
 	3. [Fan](https://github.com/outdoorbits/little-backup-box/wiki/02c._Fan)
 	4. [Power supply](https://github.com/outdoorbits/little-backup-box/wiki/02d._Power)
 3. [Installation](https://github.com/outdoorbits/little-backup-box/wiki/03._Installation)
