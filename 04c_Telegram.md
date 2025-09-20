@@ -1,8 +1,8 @@
 # Telegram
 
-[Setup](#setup-at-telegram)
-[Setup Little-Backup-Box](#setup-little-backup-box)
-[Troubleshooting](#troubleshooting)
+[Setup](#setup-at-telegram) \
+[Setup Little-Backup-Box](#setup-little-backup-box) \
+[Troubleshooting](#troubleshooting) \
 
 # Setup at Telegram
 To publish media from Little-Backup-Box to Telegram, you first need to set up a bot and a group or channel. This is an example setup.
@@ -64,5 +64,5 @@ Also check whether your bot's "Group Privacy" is set to off. This is required so
 <kbd><img src="images/telegram/14_group_privacy_off_success.jpg" /></kbd>
 
 ## Problems sending individual files
-Telegram allows you to send files up to 50 MB. Larger files will be rejected and result in an error message.
+Telegram allows you to send files up to 50 MB. Larger files will be rejected and result in an error message. \
 The email report provides detailed information about any sending issues.
