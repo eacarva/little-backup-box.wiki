@@ -1,5 +1,9 @@
 # Telegram
 
+[Setup](#setup-at-telegram)
+[Setup Little-Backup-Box](#setup-little-backup-box)
+[Troubleshooting](#troubleshooting)
+
 # Setup at Telegram
 To publish media from Little-Backup-Box to Telegram, you first need to set up a bot and a group or channel. This is an example setup.
 
@@ -40,20 +44,25 @@ Now all you have to do is enter your token in the Little-Backup-Box setup and re
 In View, you can now mark media for upload and publish it to your group from the backup page.
 
 # Troubleshooting
+## Chat does not appear
 If the desired chat does not appear (or no longer appears) in the Telegram chat selection list in Little-Backup-Box, simply post "/start" in that chat.
 
 Also check whether your bot's "Group Privacy" is set to off. This is required so that the bot can read messages from the group. This is necessary to obtain the corresponding chat IDs for the groups.
 
-## How to allow your bot to read messages (Group Privacy=off)
+### How to allow your bot to read messages (Group Privacy=off)
 
-### Go to your chat with “BotFather” and select your bot
+#### Go to your chat with “BotFather” and select your bot
 <kbd><img src="images/telegram/11_botfather.jpg" /></kbd>
 
-### Select "Bot settings" and "Group privacy"
+#### Select "Bot settings" and "Group privacy"
 <kbd><img src="images/telegram/12_bot_settings.jpg" /></kbd>
 
-### Turn "Group privacy" off
+#### Turn "Group privacy" off
 <kbd><img src="images/telegram/13_group_privacy_off.jpg" /></kbd>
 
-### Check success
+#### Check success
 <kbd><img src="images/telegram/14_group_privacy_off_success.jpg" /></kbd>
+
+## Problems sending individual files
+Telegram allows you to send files up to 50 MB. Larger files will be rejected and result in an error message.
+The email report provides detailed information about any sending issues.
