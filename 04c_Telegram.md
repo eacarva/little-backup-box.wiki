@@ -1,6 +1,6 @@
 # Telegram
 
-[Setup](#setup-at-telegram) \
+[Setup at Telegram](#setup-at-telegram) \
 [Setup Little-Backup-Box](#setup-little-backup-box) \
 [Troubleshooting](#troubleshooting)
 
