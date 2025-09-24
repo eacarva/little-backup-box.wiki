@@ -14,6 +14,7 @@
 	2. [Cloud services](https://github.com/outdoorbits/little-backup-box/wiki/04b._Cloud_services)
 	3. [Telegram](https://github.com/outdoorbits/little-backup-box/wiki/04c_Telegram)
 	4. [Mastodon](https://github.com/outdoorbits/little-backup-box/wiki/04d_Mastodon)
+	5. [Bluesky](https://github.com/outdoorbits/little-backup-box/wiki/04e_Bluesky)
 5. [Operation](https://github.com/outdoorbits/little-backup-box/wiki/05._Operation)
 	1. [View image viewer](https://github.com/outdoorbits/little-backup-box/wiki/05a._view_image_viewer)
 	2. [Comitup](https://github.com/outdoorbits/little-backup-box/wiki/05b._Comitup)
