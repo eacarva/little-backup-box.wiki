@@ -80,12 +80,7 @@ Supports basic inline formatting:
 - `*bold*` → **bold**
 - `_italic_` → *italic*
 - `` `code` `` (inline)
-- ``` ```code block``` ``` (fenced)
 - `[link text](https://example.com)`
-
-Line breaks:
-- `\n` = new line
-- `\n\n` = paragraph
 
 ⚠️ Notes:
 - No underline or strikethrough support.
