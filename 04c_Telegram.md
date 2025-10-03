@@ -71,9 +71,9 @@ The email report provides detailed information about any sending issues.
 # Formatting
 Little-Backup-Box interprets the file extension when sending text to Telegram:
 
-- **`.txt` files** → sent as plain text
-- **`.html` files** → sent using **HTML parse mode**
-- **`.md` files** → sent using **MarkdownV2 parse mode**
+- **`.txt` files** → send as plain text
+- **`.html` files** → send using **HTML parse mode**
+- **`.md` files** → send using **MarkdownV2 parse mode**
 
 ## MarkdownV2
 Supports simple inline formatting, e.g.:
