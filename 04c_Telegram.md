@@ -66,3 +66,37 @@ Also check whether your bot's "Group Privacy" is set to off. This is required so
 ## Problems sending individual files
 Telegram allows you to send files up to 50 MB. Larger files will be rejected and result in an error message. \
 The email report provides detailed information about any sending issues.
+
+# Formatting
+Little-Backup-Box interprets the file extension when sending text to Telegram:
+
+- **`.html` files** → sent using **HTML parse mode**
+- **`.md` files** → sent using **MarkdownV2 parse mode**
+
+## MarkdownV2
+Supports simple inline formatting, e.g.:
+- `*bold*` → **bold**
+- `_italic_` → *italic*
+- `__underline__` → underline
+- `~strikethrough~` → ~~strikethrough~~
+- `` `code` `` or ``` ```code block``` ```
+- `[link text](https://example.com)`
+
+Line breaks:
+- `\n` = new line
+- `\n\n` = paragraph
+
+⚠️ Special characters (`. - ( ) ! [ ]` etc.) must be escaped with `\` (if not used as part of a formatting command).
+
+## HTML
+Also supported by Telegram, with a minimal tag set:
+- `<b>bold</b>` → **bold**
+- `<i>italic</i>` → *italic*
+- `<u>underline</u>` → underline
+- `<s>strikethrough</s>` → ~~strikethrough~~
+- `<code>inline code</code>` or `<pre>code block</pre>`
+- `<a href="https://example.com">link text</a>`
+
+Line breaks:
+- `\n` is ignored
+- use `<br>` for line breaks
