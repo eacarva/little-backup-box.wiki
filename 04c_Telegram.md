@@ -75,20 +75,23 @@ Little-Backup-Box interprets the file extension when sending text to Telegram:
 - **`.html` files** → send using **HTML parse mode**
 - **`.md` files** → send using **MarkdownV2 parse mode**
 
-## MarkdownV2
-Supports simple inline formatting, e.g.:
+## Markdown
+Supports basic inline formatting:
 - `*bold*` → **bold**
 - `_italic_` → *italic*
-- `__underline__` → underline
-- `~strikethrough~` → ~~strikethrough~~
-- `` `code` `` or ``` ```code block``` ```
+- `` `code` `` (inline)
+- ``` ```code block``` ``` (fenced)
 - `[link text](https://example.com)`
 
 Line breaks:
 - `\n` = new line
 - `\n\n` = paragraph
 
-⚠️ Special characters (`. - ( ) ! [ ]` etc.) must be escaped with `\` (if not used as part of a formatting command).
+⚠️ Notes:
+- No underline or strikethrough support.
+- Nested formatting is unreliable → better avoid it.
+- Literal `*`, `_`, `` ` ``, `[` should be escaped with `\` if not intended as formatting.
+
 
 ## HTML
 Also supported by Telegram, with a minimal tag set:
