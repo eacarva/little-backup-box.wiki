@@ -2,7 +2,7 @@
 
 [Setup at Telegram](#setup-at-telegram) \
 [Setup Little-Backup-Box](#setup-little-backup-box) \
-[Troubleshooting](#troubleshooting)
+[Troubleshooting](#troubleshooting) \
 [Formatting](#formatting)
 
 # Setup at Telegram
