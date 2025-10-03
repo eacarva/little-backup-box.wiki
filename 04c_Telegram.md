@@ -3,6 +3,7 @@
 [Setup at Telegram](#setup-at-telegram) \
 [Setup Little-Backup-Box](#setup-little-backup-box) \
 [Troubleshooting](#troubleshooting)
+[Formatting](#formatting)
 
 # Setup at Telegram
 To publish media from Little-Backup-Box to Telegram, you first need to set up a bot and a group or channel. This is an example setup.
