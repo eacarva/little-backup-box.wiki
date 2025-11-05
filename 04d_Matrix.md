@@ -47,5 +47,5 @@ If the room list is empty, it means your bot account has no rooms it can write t
 - Join or create a room in your Matrix client using your account.
 - Ensure the account you used for the token has permission to send messages in that room (or set it as admin/moderator).
 - If needed, create a new room: in your Matrix client create a “New room”, name it, set write permissions for your bot account.
-- After the room exists and the bot account is joined with send rights, retry **“Select room”** in Little Backup Box — the room should then appear.
+- After the room exists and the bot account is joined with send rights, retry **“Select room”** in Little Backup Box - the room should then appear.
 
