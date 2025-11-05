@@ -1,4 +1,4 @@
-# Telegram
+# How to configure Telegram
 
 [Setup at Telegram](#setup-at-telegram) \
 [Setup Little-Backup-Box](#setup-little-backup-box) \

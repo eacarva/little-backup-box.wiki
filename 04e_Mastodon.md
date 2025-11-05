@@ -1,6 +1,6 @@
 # How to configure Mastodon
 
-When configuring **Little Backup Box → Settings → Social media → Mastodon®**,
+When configuring **Little Backup Box → Settings → Social media → Mastodon**,
 you need to enter:
 
 - **Mastodon base URL** and
