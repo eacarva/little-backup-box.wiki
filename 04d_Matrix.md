@@ -1,38 +1,5 @@
 # How to configure Matrix
 
-When configuring **Little Backup Box → Settings → Social media → Matrix**,
-you need to enter:
-
-- **Matrix Homesever**
-- **Matrix Username**
-- **Matrix Password**
-
-## Wozu Matrix?
-Beschreibe kurz, für welche Anwenundungen Matrix optimal ist
-
-## Wenn Du noch keinen Matrix-Account hast
-Beschreibe, wie man z.B. auf matrix.org einen Account anlegt und welcher Username sich daraus ergibt
-
-## Konfiguration von LBB
-Social media -> Configure Matrix -> Button "Fetch token" öffnet popup Dialog
-Eingaben:
-Homeserver: z.B. https://matrix.org
-Username (Beispiel)
-Password
-Button "Fetch token"
-Button close falls success
-
-Token wird automatisch in das Eingabefeld "Access token of the bot account" übernommen.
-
-Button "Select room" öffnet popup Dialog. Hier werden alle rooms angezeigt, für die Schreibrechte vorliegen. Einen Raum anklicken, ggf. "Send test message" klicken und "Apply". Der Raum wird ebenfalls ins Setup übernommen - Eingabefeld "Matrix room ID". Speichern nicht vergessen.
-
-### Falls keine rooms angezeigt werden
-erkläre,wie rooms erstellt werden oder man beitreten kann
-
-
-
-# How to configure Matrix
-
 When configuring **Little Backup Box → Settings → Social media → Matrix**, you need to enter:
 
 - **Matrix Homeserver**
@@ -43,7 +10,7 @@ When configuring **Little Backup Box → Settings → Social media → Matrix**,
 
 ## Why Matrix?
 Matrix is ideal for applications where you want real-time messaging, collaboration or social posting in a decentralised, open-protocol environment. According to the official guide, its merits include:
-- Full control over your data and homeserver choice
+- Full control over your data and homeserver choice.
 - Federation across servers: you can communicate with users on other homeservers.
 - Support for end-to-end encryption, group chats, rooms/spaces, bridging to other services.
 Hence if you want to post backups, notifications or social messages to a room you control (rather than a central platform), Matrix is a very good choice.
@@ -51,7 +18,7 @@ Hence if you want to post backups, notifications or social messages to a room yo
 ---
 
 ## If you don’t yet have a Matrix account
-You can use a public homeserver such as Matrix.org Foundation’s server ([[https://matrix.org]]) to create your first account.
+You can use a public homeserver such as Matrix.org Foundation’s server (https://matrix.org) to create your first account.
 Steps:
 1. Visit a Matrix client or the registration page (for example via Element) on the homeserver of your choice.
 2. Choose the homeserver (e.g. `matrix.org`) and click “Create account” or “Register”.
@@ -69,7 +36,7 @@ Steps:
    - Username: your full MXID username (e.g. `@alice:matrix.org`)
    - Password: the password you set when registering your account
 3. Click **“Fetch token”**.
-4. If successful, the dialog shows success and you click **Apply**. The Access Token is automatically filled into the field **“Access token of the bot account”**.
+4. If successful, the dialog shows success and you click **“Apply”**. The Access Token is automatically filled into the field **“Access token of the bot account”**.
 5. Click **“Select room”** → another popup dialog appears listing all rooms for which the bot account has write permissions.
 6. Click the room you wish to use. (Optionally click **“Send test message”** to verify.)
 7. Click **“Apply”**, and the room is selected and its Room ID is inserted into the field **“Matrix room ID”**.
