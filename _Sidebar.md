@@ -18,7 +18,7 @@
 	6. [Bluesky](https://github.com/outdoorbits/little-backup-box/wiki/04f_Bluesky)
 5. [Operation](https://github.com/outdoorbits/little-backup-box/wiki/05._Operation)
 	1. [Backup](https://github.com/outdoorbits/little-backup-box/wiki/05a._Backup)
-	2. [View image viewer](https://github.com/outdoorbits/little-backup-box/wiki/05b._view_image_viewer)
+	2. [View image viewer](https://github.com/outdoorbits/little-backup-box/wiki/05b._View_image_viewer)
 	3. [Comitup](https://github.com/outdoorbits/little-backup-box/wiki/05c._Comitup)
 6. [Thoughts for travelling](https://github.com/outdoorbits/little-backup-box/wiki/06._Thoughts_for_travelling)
 7. [Troubleshooting](https://github.com/outdoorbits/little-backup-box/wiki/07._Troubleshooting)
